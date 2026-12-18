@@ -1,0 +1,17 @@
+{
+  "name": "aut-github-api-issue-pr-triage",
+  "displayName": "Automating GitHub Issue Labeling, PR Checks, and Release Notes (Tự động hóa gắn nhãn Issue, kiểm tra PR và xuất Release Notes trên GitHub)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-github-api-issue-pr-triage",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Automating GitHub Issue Labeling, PR Checks, and Release Notes | Tự động hóa gắn nhãn Issue, kiểm tra PR và xuất Release Notes trên GitHub - Triển khai GitHub Actions và script gh CLI",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-github-api-issue-pr-triage (Tự động hóa gắn nhãn Issue, kiểm tra PR và xuất Release Notes trên GitHub) to my current task",
+    "Validate inputs and checklist for aut-github-api-issue-pr-triage"
+  ]
+}
